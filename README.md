@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/mytlyy0745/explain-job-grandma-20261217/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 [![reward](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/mytlyy0745/explain-job-grandma-20261217/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 
-> Grandma, I'm a prompt engineer: I sweet-talk a robot all day, like coaxing your whistling pressure cooker — ask vaguely, and it lies confidently.
+> Grandma, I'm a prompt engineer: I sweet-talk a robot all day, like your whistling pressure cooker; ask vaguely and it lies confidently, smiling.
 
-146 characters including the trailing newline (cap 200), 24 words.
+145 characters including the trailing newline (cap 200), 23 words.
 
 ## How to run
 
