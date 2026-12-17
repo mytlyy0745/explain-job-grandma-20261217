@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write the entry line for make.fun bounty u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9."""
 
-ENTRY = "Grandma, I'm a prompt engineer: I sweet-talk a robot all day, like coaxing your whistling pressure cooker, because rude questions make it lie confidently."
+ENTRY = "Grandma, I'm a prompt engineer: I sweet-talk a robot all day, like coaxing your whistling pressure cooker — ask vaguely, and it lies confidently."
 CAP = 200
 MAX_WORDS = 25
 
